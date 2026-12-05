@@ -25,7 +25,3 @@ jobs:
         run: pnpm test
       - name: Production build
         run: pnpm build
-        env:
-          # Placeholders: the build only needs these to exist. Real values live in the hosting settings.
-          NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
-          NEXT_PUBLIC_SUPABASE_ANON_KEY: placeholder
