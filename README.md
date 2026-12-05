@@ -38,3 +38,7 @@ Fonts are bundled from npm, so it builds and runs with no internet connection.
 ## Privacy
 
 No personal data is collected. Use first names or fun names only.
+
+## Licence
+
+MIT. See `LICENSE`.
